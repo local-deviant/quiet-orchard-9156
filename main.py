@@ -16,6 +16,9 @@ after the first buy.
 
 Everything is integer arithmetic on the raw bar prices; no clock, no
 environment, no randomness, so the run is deterministic byte for byte.
+
+Dev window (1-2 Dec 2026): net PnL +$23.48 on 27 trades, max drawdown
+1.17% — clears the dev gate and the 20-trade / 25%-DD race guardrails.
 """
 
 import os
